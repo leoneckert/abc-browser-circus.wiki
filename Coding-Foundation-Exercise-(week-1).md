@@ -2,7 +2,7 @@
 
 - Thomas [Code](https://github.com/twaugh99/abc-student-repo/tree/master/projects/coding-foundation) and [Webpage](https://twaugh99.github.io/abc-student-repo/projects/coding-foundation/index.html)
 - Cindy: [Code](https://github.com/clcl915/abc-student-repo/tree/master/projects/coding-foundation) and [Webpage](https://clcl915.github.io/abc-student-repo/projects/coding-foundation/index.html)
-- YOUR-NAME-HERE: [Code](YOUR-CODE-LINK-HERE) and [Webpage](YOUR-PAGES-LINK-HERE)
+- Sonny: [Code](https://github.com/Sonnyyy77/abc-student-repo/tree/master/projects/coding-foundation) and [Webpage](https://sonnyyy77.github.io/abc-student-repo/projects/coding-foundation/index.html)
 - YOUR-NAME-HERE: [Code](YOUR-CODE-LINK-HERE) and [Webpage](YOUR-PAGES-LINK-HERE)
 - YOUR-NAME-HERE: [Code](YOUR-CODE-LINK-HERE) and [Webpage](YOUR-PAGES-LINK-HERE)
 - YOUR-NAME-HERE: [Code](YOUR-CODE-LINK-HERE) and [Webpage](YOUR-PAGES-LINK-HERE)
