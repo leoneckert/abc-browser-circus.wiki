@@ -4,7 +4,7 @@
 - Cindy: [Code](https://github.com/clcl915/abc-student-repo/tree/master/projects/coding-foundation) and [Webpage](https://clcl915.github.io/abc-student-repo/projects/coding-foundation/index.html)
 - Sonny: [Code](https://github.com/Sonnyyy77/abc-student-repo/tree/master/projects/coding-foundation) and [Webpage](https://sonnyyy77.github.io/abc-student-repo/projects/coding-foundation/index.html)
 - Nawaf: [Code](https://github.com/nko2005/abc-student-repo/tree/master/projects/coding-foundation) and [Webpage](https://nko2005.github.io/abc-student-repo/projects/coding-foundation/index.html)
-- YOUR-NAME-HERE: [Code](https://github.com/clover0208/abc-student-repo/tree/master/coding-exercise/one) and [Webpage](https://clover0208.github.io/abc-student-repo/coding-exercise/one/coding-exercise-one.html)
+- Clover: [Code](https://github.com/clover0208/abc-student-repo/tree/master/coding-exercise/one) and [Webpage](https://clover0208.github.io/abc-student-repo/coding-exercise/one/coding-exercise-one.html)
 - YOUR-NAME-HERE: [Code](YOUR-CODE-LINK-HERE) and [Webpage](YOUR-PAGES-LINK-HERE)
 - YOUR-NAME-HERE: [Code](YOUR-CODE-LINK-HERE) and [Webpage](YOUR-PAGES-LINK-HERE)
 - YOUR-NAME-HERE: [Code](YOUR-CODE-LINK-HERE) and [Webpage](YOUR-PAGES-LINK-HERE)
