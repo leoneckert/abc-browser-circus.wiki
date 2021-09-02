@@ -1,6 +1,6 @@
 [how to add your work](#how-to-add-your-work)
 
-- YOUR-NAME-HERE: [Code](YOUR-CODE-LINK-HERE) and [Webpage](YOUR-PAGES-LINK-HERE)
+- Thomas [Code](https://github.com/twaugh99/abc-student-repo/tree/master/projects/coding-foundation) and [Webpage](https://twaugh99.github.io/abc-student-repo/projects/coding-foundation/index.html)
 - YOUR-NAME-HERE: [Code](YOUR-CODE-LINK-HERE) and [Webpage](YOUR-PAGES-LINK-HERE)
 - YOUR-NAME-HERE: [Code](YOUR-CODE-LINK-HERE) and [Webpage](YOUR-PAGES-LINK-HERE)
 - YOUR-NAME-HERE: [Code](YOUR-CODE-LINK-HERE) and [Webpage](YOUR-PAGES-LINK-HERE)
