@@ -2,7 +2,7 @@
 
 - Clover: [Response](https://github.com/clover0208/abc-student-repo/blob/master/Reading/Reading-one.md)
 - Nawaf: [Response](https://github.com/nko2005/abc-student-repo/blob/master/Reading-Responses/High-Infidelity-RR.md)
-- YOUR-NAME-HERE: [Response](YOUR-LINK-HERE)
+- Oona: [Response](https://github.com/piinkoon/abc-student-repo/blob/master/readings/reading1.md)
 - YOUR-NAME-HERE: [Response](YOUR-LINK-HERE)
 - YOUR-NAME-HERE: [Response](YOUR-LINK-HERE)
 - YOUR-NAME-HERE: [Response](YOUR-LINK-HERE)
