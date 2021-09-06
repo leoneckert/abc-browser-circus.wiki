@@ -6,7 +6,7 @@
 - Thomas: [Response](https://github.com/twaugh99/abc-student-repo/blob/master/blog/highInfidelity.md)
 - Sophie: [Response](https://github.com/Xiao-Peng-Sophie/abc-student-repo/blob/master/projects/week1reading/reflection.md)
 - Sonny: [Response](https://github.com/Sonnyyy77/abc-student-repo/blob/master/projects/Reading/reading-response-0906.md)
-- YOUR-NAME-HERE: [Response](YOUR-LINK-HERE)
+- Cindy: [Response](https://github.com/clcl915/abc-student-repo/blob/master/readings/reading_1.md)
 
 
 #### how to add your work
