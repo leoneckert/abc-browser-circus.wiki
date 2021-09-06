@@ -4,7 +4,7 @@
 - Nawaf: [Response](https://github.com/nko2005/abc-student-repo/blob/master/Reading-Responses/High-Infidelity-RR.md)
 - Oona: [Response](https://github.com/piinkoon/abc-student-repo/blob/master/readings/reading1.md)
 - Thomas: [Response](https://github.com/twaugh99/abc-student-repo/blob/master/blog/highInfidelity.md)
-- YOUR-NAME-HERE: [Response](YOUR-LINK-HERE)
+- Sophie: [Response](https://github.com/Xiao-Peng-Sophie/abc-student-repo/blob/master/projects/week1reading/reflection.md)
 - YOUR-NAME-HERE: [Response](YOUR-LINK-HERE)
 - YOUR-NAME-HERE: [Response](YOUR-LINK-HERE)
 
