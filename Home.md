@@ -6,7 +6,7 @@ On each section's page, you can add links to your work.
 
 ###### Sections:
 
-- [ ] 📚 [Reading #2: Vernacular Web 1 & 2 (week 3)](https://github.com/leoneckert/abc-browser-circus/wiki/Reading-%232:-Vernacular-Web-(week-3))
+- [ ] 📚 [Reading #2: Vernacular Web 1 & 2 (week 3)](Reading-%232:-Vernacular-Web-1-&-2-(week-3))
 - [X] 📚 [Reading #1: High Infidelity (week 2)](https://github.com/leoneckert/abc-browser-circus/wiki/Reading-%231:-High-Infidelity-(week-2))
 - [X] 👾 [Coding Foundation Exercise (week 1)](https://github.com/leoneckert/abc-browser-circus/wiki/Coding-Foundation-Exercise-(week-1))
 
