@@ -1,6 +1,6 @@
 [how to add your work](#how-to-add-your-work)
 
-- YOUR-NAME-HERE: [Response](YOUR-LINK-HERE)
+- Oona: [Response](https://github.com/piinkoon/abc-student-repo/blob/master/readings/reading2.md)
 - YOUR-NAME-HERE: [Response](YOUR-LINK-HERE)
 - YOUR-NAME-HERE: [Response](YOUR-LINK-HERE)
 - YOUR-NAME-HERE: [Response](YOUR-LINK-HERE)
