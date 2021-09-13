@@ -4,7 +4,7 @@
 - Thomas: [Response](https://github.com/twaugh99/abc-student-repo/blob/master/blog/vernacularWeb.md)
 - Sophie: [Response](https://github.com/Xiao-Peng-Sophie/abc-student-repo/blob/master/projects/week2reading/reflection.md)
 - Cindy: [Response](https://github.com/clcl915/abc-student-repo/blob/master/readings/reading_2.md)
-- Clover: [Response](https://github.com/clover0208/abc-student-repo/blob/master/Reading/week02.md
+- Clover: [Response](https://github.com/clover0208/abc-student-repo/blob/master/Reading/week02.md)
 - YOUR-NAME-HERE: [Response](YOUR-LINK-HERE)
 - YOUR-NAME-HERE: [Response](YOUR-LINK-HERE)
 
