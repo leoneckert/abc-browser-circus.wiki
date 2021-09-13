@@ -5,7 +5,7 @@
 - Sophie: [Response](https://github.com/Xiao-Peng-Sophie/abc-student-repo/blob/master/projects/week2reading/reflection.md)
 - Cindy: [Response](https://github.com/clcl915/abc-student-repo/blob/master/readings/reading_2.md)
 - Clover: [Response](https://github.com/clover0208/abc-student-repo/blob/master/Reading/week02.md)
-- Shirley: [Response](https://github.com/shirley-liu32/abc-student-repo/blob/89cdca596ae421db422cd95ace0c6a3228dc4041/readings/vernacular_web.md)
+- Shirley: [Response](https://github.com/shirley-liu32/abc-student-repo/blob/master/readings/vernacular_web.md)
 - YOUR-NAME-HERE: [Response](YOUR-LINK-HERE)
 - YOUR-NAME-HERE: [Response](YOUR-LINK-HERE)
 
