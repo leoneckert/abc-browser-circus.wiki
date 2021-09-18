@@ -7,6 +7,7 @@
 - Sophie: [Response](https://github.com/Xiao-Peng-Sophie/abc-student-repo/blob/master/projects/week1reading/reflection.md)
 - Sonny: [Response](https://github.com/Sonnyyy77/abc-student-repo/blob/master/projects/Reading/reading-response-0906.md)
 - Cindy: [Response](https://github.com/clcl915/abc-student-repo/blob/master/readings/reading_1.md)
+- Shirley: [Response](https://github.com/shirley-liu32/abc-student-repo/blob/master/readings/high_infidelity.md)
 
 
 #### how to add your work
