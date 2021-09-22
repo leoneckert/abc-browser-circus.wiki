@@ -1,6 +1,6 @@
 [how to add your work](#how-to-add-your-work)
 
-- YOUR-NAME-HERE: [Prototype](YOUR-LINK-HERE)
+- Thomas: [Prototype](https://github.com/twaugh99/abc-student-repo/tree/master/projects/project-A/paperPrototypes)
 - YOUR-NAME-HERE: [Prototype](YOUR-LINK-HERE)
 - YOUR-NAME-HERE: [Prototype](YOUR-LINK-HERE)
 - YOUR-NAME-HERE: [Prototype](YOUR-LINK-HERE)
