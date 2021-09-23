@@ -6,7 +6,7 @@
 - Clover: [Prototype](https://github.com/clover0208/abc-student-repo/blob/master/prototype.png)
 - Nawaf: [Prototype](https://nko2005.github.io/abc-student-repo/projects/Project-A/Paper-Proto.pdf)
 - Sonny: [Prototype](https://github.com/Sonnyyy77/abc-student-repo/blob/master/projects/project-A/IMG_3266.JPG)
-- YOUR-NAME-HERE: [Prototype](YOUR-LINK-HERE)
+- Sophie: [Prototype](https://github.com/Xiao-Peng-Sophie/abc-student-repo/blob/master/projects/projectA_ideas/projectA.png)
 - YOUR-NAME-HERE: [Prototype](YOUR-LINK-HERE)
 
 
