@@ -7,7 +7,7 @@
 - Nawaf: [Prototype](https://nko2005.github.io/abc-student-repo/projects/Project-A/Paper-Proto.pdf)
 - Sonny: [Prototype](https://github.com/Sonnyyy77/abc-student-repo/blob/master/projects/project-A/IMG_3266.JPG)
 - Sophie: [Prototype](https://github.com/Xiao-Peng-Sophie/abc-student-repo/blob/master/projects/projectA_ideas/projectA.png)
-- YOUR-NAME-HERE: [Prototype](YOUR-LINK-HERE)
+- Shirley: [Prototype](https://github.com/shirley-liu32/abc-student-repo/blob/master/projects/projectA/prototype.pdf)
 
 
 #### how to add your work
