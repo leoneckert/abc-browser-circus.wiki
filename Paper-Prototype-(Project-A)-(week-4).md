@@ -5,7 +5,7 @@
 - Cindy: [Prototype](https://github.com/clcl915/abc-student-repo/blob/master/projects/project-A/paper-prototype/projectA_pp.md)
 - Clover: [Prototype](https://github.com/clover0208/abc-student-repo/blob/master/prototype.png)
 - Nawaf: [Prototype](https://nko2005.github.io/abc-student-repo/projects/Project-A/Paper-Proto.pdf)
-- YOUR-NAME-HERE: [Prototype](YOUR-LINK-HERE)
+- Sonny: [Prototype](https://github.com/Sonnyyy77/abc-student-repo/blob/master/projects/project-A/IMG_3266.JPG)
 - YOUR-NAME-HERE: [Prototype](YOUR-LINK-HERE)
 - YOUR-NAME-HERE: [Prototype](YOUR-LINK-HERE)
 
