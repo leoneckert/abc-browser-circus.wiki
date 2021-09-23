@@ -3,7 +3,7 @@
 - Thomas: [Prototype](https://github.com/twaugh99/abc-student-repo/tree/master/projects/project-A/paperPrototypes)
 - Oona: [Prototype](https://github.com/piinkoon/abc-student-repo/blob/master/paper-prototypes/projectA.md)
 - Cindy: [Prototype](https://github.com/clcl915/abc-student-repo/blob/master/projects/project-A/paper-prototype/projectA_pp.md)
-- YOUR-NAME-HERE: [Prototype](YOUR-LINK-HERE)
+- Clover: [Prototype](https://github.com/clover0208/abc-student-repo/blob/master/prototype.png)
 - YOUR-NAME-HERE: [Prototype](YOUR-LINK-HERE)
 - YOUR-NAME-HERE: [Prototype](YOUR-LINK-HERE)
 - YOUR-NAME-HERE: [Prototype](YOUR-LINK-HERE)
