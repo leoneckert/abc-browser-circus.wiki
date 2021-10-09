@@ -6,7 +6,8 @@ On each section's page, you can add links to your work.
 
 ###### Sections:
 
-- [ ] 📐 [Paper Prototype (Project A) (week 4)](https://github.com/leoneckert/abc-browser-circus/wiki/Paper-Prototype-(Project-A)-(week-4))
+- [ ] 📚 [Reading #3: I Have Nothing to Say and I’m Saying It (week 6)](./Reading-%233:-I-Have-Nothing-to-Say-and-I’m-Saying-It-(week-6))
+- [X] 📐 [Paper Prototype (Project A) (week 4)](https://github.com/leoneckert/abc-browser-circus/wiki/Paper-Prototype-(Project-A)-(week-4))
 - [X] 📚 [Reading #2: Vernacular Web 1 & 2 (week 3)](./Reading-%232:-Vernacular-Web-1-&-2-(week-3))
 - [X] 📚 [Reading #1: High Infidelity (week 2)](https://github.com/leoneckert/abc-browser-circus/wiki/Reading-%231:-High-Infidelity-(week-2))
 - [X] 👾 [Coding Foundation Exercise (week 1)](https://github.com/leoneckert/abc-browser-circus/wiki/Coding-Foundation-Exercise-(week-1))
