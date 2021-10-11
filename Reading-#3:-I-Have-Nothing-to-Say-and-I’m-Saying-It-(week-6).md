@@ -5,7 +5,7 @@
 - Oona: [Response](https://github.com/piinkoon/abc-student-repo/blob/master/readings/reading3.md)
 - Sophie: [Response](https://github.com/Xiao-Peng-Sophie/abc-student-repo/blob/master/projects/reading3/reflection.md)
 - Clover: [Response](https://github.com/clover0208/abc-student-repo/blob/master/Reading/Reading03.md)
-- YOUR-NAME-HERE: [Response](YOUR-LINK-HERE)
+- Cindy: [Response](https://github.com/clcl915/abc-student-repo/blob/master/readings/reading_3.md)
 - YOUR-NAME-HERE: [Response](YOUR-LINK-HERE)
 - YOUR-NAME-HERE: [Response](YOUR-LINK-HERE)
 
