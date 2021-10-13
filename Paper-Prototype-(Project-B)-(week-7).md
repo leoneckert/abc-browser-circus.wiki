@@ -1,6 +1,6 @@
 [how to add your work](#how-to-add-your-work)
 
-- YOUR-NAME-HERE: [Prototype](YOUR-LINK-HERE)
+- Shirley: [Prototype](https://github.com/shirley-liu32/abc-student-repo/blob/master/projects/projectB/prototype.md)
 - YOUR-NAME-HERE: [Prototype](YOUR-LINK-HERE)
 - YOUR-NAME-HERE: [Prototype](YOUR-LINK-HERE)
 - YOUR-NAME-HERE: [Prototype](YOUR-LINK-HERE)
