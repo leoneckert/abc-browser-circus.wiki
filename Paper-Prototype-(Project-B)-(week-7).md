@@ -5,7 +5,7 @@
 - Thomas: [Prototype](https://github.com/twaugh99/abc-student-repo/tree/master/projects/project-B/prototype)
 - Oona: [Prototype](https://github.com/piinkoon/abc-student-repo/blob/master/paper-prototypes/projectB/projectB.md)
 - Clover: [Prototype](https://github.com/clover0208/abc-student-repo/blob/master/ProjectB.md)
-- YOUR-NAME-HERE: [Prototype](YOUR-LINK-HERE)
+- Sophie: [Prototype](https://github.com/Xiao-Peng-Sophie/abc-student-repo/blob/master/projects/projectB_prototype/README.md)
 - YOUR-NAME-HERE: [Prototype](YOUR-LINK-HERE)
 - YOUR-NAME-HERE: [Prototype](YOUR-LINK-HERE)
 
