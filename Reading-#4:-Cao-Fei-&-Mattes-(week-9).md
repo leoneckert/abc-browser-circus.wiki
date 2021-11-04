@@ -1,5 +1,6 @@
 [how to add your work](#how-to-add-your-work)
 
+- Thomas: [Response](https://github.com/twaugh99/abc-student-repo/blob/master/blog/space-readings.md)
 - YOUR-NAME-HERE: [Response](YOUR-LINK-HERE)
 - YOUR-NAME-HERE: [Response](YOUR-LINK-HERE)
 - YOUR-NAME-HERE: [Response](YOUR-LINK-HERE)
@@ -7,13 +8,7 @@
 - YOUR-NAME-HERE: [Response](YOUR-LINK-HERE)
 - YOUR-NAME-HERE: [Response](YOUR-LINK-HERE)
 - YOUR-NAME-HERE: [Response](YOUR-LINK-HERE)
-- YOUR-NAME-HERE: [Response](YOUR-LINK-HERE)
-- YOUR-NAME-HERE: [Response](YOUR-LINK-HERE)
-- YOUR-NAME-HERE: [Response](YOUR-LINK-HERE)
-- YOUR-NAME-HERE: [Response](YOUR-LINK-HERE)
-- YOUR-NAME-HERE: [Response](YOUR-LINK-HERE)
-- YOUR-NAME-HERE: [Response](YOUR-LINK-HERE)
-- YOUR-NAME-HERE: [Response](YOUR-LINK-HERE)
+
 
 
 #### how to add your work
