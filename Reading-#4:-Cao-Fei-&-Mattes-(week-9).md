@@ -4,7 +4,7 @@
 - Nawaf: [Response](https://github.com/nko2005/abc-student-repo/blob/master/Reading-Responses/Reading-Response-4.MD)
 - Oona: [Response](https://github.com/piinkoon/abc-student-repo/blob/master/readings/reading4.md)
 - Clover: [Response](https://github.com/clover0208/abc-student-repo/blob/master/Reading/Reading04.md)
-- YOUR-NAME-HERE: [Response](YOUR-LINK-HERE)
+- Sophie: [Response](https://github.com/Xiao-Peng-Sophie/abc-student-repo/tree/master/projects/reading5)
 - YOUR-NAME-HERE: [Response](YOUR-LINK-HERE)
 - YOUR-NAME-HERE: [Response](YOUR-LINK-HERE)
 - YOUR-NAME-HERE: [Response](YOUR-LINK-HERE)
