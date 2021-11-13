@@ -6,7 +6,9 @@ On each section's page, you can add links to your work.
 
 ###### Sections:
 
-- [ ] 📚 [Reading #4: Cao Fei & Mattes (week 9)](./Reading-%234:-Cao-Fei-&-Mattes-(week-9))
+- [ ] 📚 [Reading #5: Online Intimacy (week 12)](./Reading-%235:-Online-Intimacy-(week-12))
+- [ ] 📐 [Paper Prototype (Project C) (week 11)](./Paper-Prototype-(Project-C)-(week-11))
+- [X] 📚 [Reading #4: Cao Fei & Mattes (week 9)](./Reading-%234:-Cao-Fei-&-Mattes-(week-9))
 - [X] 📐 [Paper Prototype (Project B) (week 7)](./Paper-Prototype-(Project-B)-(week-7))
 - [X] 📚 [Reading #3: I Have Nothing to Say and I’m Saying It (week 6)](./Reading-%233:-I-Have-Nothing-to-Say-and-I’m-Saying-It-(week-6))
 - [X] 📐 [Paper Prototype (Project A) (week 4)](https://github.com/leoneckert/abc-browser-circus/wiki/Paper-Prototype-(Project-A)-(week-4))
