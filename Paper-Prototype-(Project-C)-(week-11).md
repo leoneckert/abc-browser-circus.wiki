@@ -1,7 +1,7 @@
 [how to add your work](#how-to-add-your-work)
 
 - Thomas: [Prototype](https://github.com/twaugh99/abc-student-repo/blob/master/projects/project-C/prototype/ServerJamPaperPrototype.png)
-- YOUR-NAME-HERE: [Prototype](YOUR-LINK-HERE)
+- Oona: [Prototype](https://github.com/piinkoon/abc-student-repo/blob/master/paper-prototypes/projectC/projectC.md)
 - YOUR-NAME-HERE: [Prototype](YOUR-LINK-HERE)
 - YOUR-NAME-HERE: [Prototype](YOUR-LINK-HERE)
 - YOUR-NAME-HERE: [Prototype](YOUR-LINK-HERE)
