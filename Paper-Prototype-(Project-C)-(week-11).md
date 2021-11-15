@@ -2,7 +2,7 @@
 
 - Thomas: [Prototype](https://github.com/twaugh99/abc-student-repo/blob/master/projects/project-C/prototype/ServerJamPaperPrototype.png)
 - Oona: [Prototype](https://github.com/piinkoon/abc-student-repo/blob/master/paper-prototypes/projectC/projectC.md)
-- YOUR-NAME-HERE: [Prototype](YOUR-LINK-HERE)
+- Cindy: [Prototype](https://github.com/clcl915/abc-student-repo/blob/master/projects/project-C/prototype/abc-proj-c-prototype.jpg)
 - YOUR-NAME-HERE: [Prototype](YOUR-LINK-HERE)
 - YOUR-NAME-HERE: [Prototype](YOUR-LINK-HERE)
 - YOUR-NAME-HERE: [Prototype](YOUR-LINK-HERE)
