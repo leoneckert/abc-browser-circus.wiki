@@ -4,7 +4,7 @@
 - Oona: [Prototype](https://github.com/piinkoon/abc-student-repo/blob/master/paper-prototypes/projectC/projectC.md)
 - Cindy: [Prototype](https://github.com/clcl915/abc-student-repo/blob/master/projects/project-C/prototype/abc-proj-c-prototype.jpg)
 - Sonny: [Prototype](https://github.com/Sonnyyy77/abc-student-repo/blob/master/projects/project-C/ProjectCPrototype.JPG)
-- YOUR-NAME-HERE: [Prototype](YOUR-LINK-HERE)
+- Sophie & Clover: [Prototype](https://github.com/Xiao-Peng-Sophie/abc-student-repo/tree/master/projects/projectC_prototype)
 - YOUR-NAME-HERE: [Prototype](YOUR-LINK-HERE)
 - YOUR-NAME-HERE: [Prototype](YOUR-LINK-HERE)
 - YOUR-NAME-HERE: [Prototype](YOUR-LINK-HERE)
