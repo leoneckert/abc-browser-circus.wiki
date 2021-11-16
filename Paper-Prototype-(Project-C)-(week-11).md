@@ -5,7 +5,7 @@
 - Cindy: [Prototype](https://github.com/clcl915/abc-student-repo/blob/master/projects/project-C/prototype/abc-proj-c-prototype.jpg)
 - Sonny: [Prototype](https://github.com/Sonnyyy77/abc-student-repo/blob/master/projects/project-C/ProjectCPrototype.JPG)
 - Sophie & Clover: [Prototype](https://github.com/Xiao-Peng-Sophie/abc-student-repo/tree/master/projects/projectC_prototype)
-- YOUR-NAME-HERE: [Prototype](YOUR-LINK-HERE)
+- Shirley: [Prototype](https://github.com/shirley-liu32/abc-student-repo/blob/master/projects/projectC/Project%20C%20Prototype.png)
 - YOUR-NAME-HERE: [Prototype](YOUR-LINK-HERE)
 - YOUR-NAME-HERE: [Prototype](YOUR-LINK-HERE)
 - YOUR-NAME-HERE: [Prototype](YOUR-LINK-HERE)
