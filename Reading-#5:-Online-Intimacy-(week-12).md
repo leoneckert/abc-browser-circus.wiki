@@ -4,7 +4,7 @@
 - Oona: [Response](https://github.com/piinkoon/abc-student-repo/blob/master/readings/reading5.md)
 - Sophie: [Response](https://github.com/Xiao-Peng-Sophie/abc-student-repo/tree/master/projects/reading_response_05)
 - Thomas: [Response](https://github.com/twaugh99/abc-student-repo/blob/master/blog/onlineIntimacy.md)
-- YOUR-NAME-HERE: [Response](YOUR-LINK-HERE)
+- Cindy: [Response](https://github.com/clcl915/abc-student-repo/blob/master/readings/reading_5.md)
 - YOUR-NAME-HERE: [Response](YOUR-LINK-HERE)
 - YOUR-NAME-HERE: [Response](YOUR-LINK-HERE)
 - YOUR-NAME-HERE: [Response](YOUR-LINK-HERE)
