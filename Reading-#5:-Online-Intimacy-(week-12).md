@@ -6,7 +6,7 @@
 - Thomas: [Response](https://github.com/twaugh99/abc-student-repo/blob/master/blog/onlineIntimacy.md)
 - Cindy: [Response](https://github.com/clcl915/abc-student-repo/blob/master/readings/reading_5.md)
 - Clover: [Response](https://github.com/clover0208/abc-student-repo/blob/master/Reading/reading05.md)
-- YOUR-NAME-HERE: [Response](YOUR-LINK-HERE)
+- Nawaf: [Response](https://github.com/nko2005/abc-student-repo/blob/master/Reading-Responses/Reading-Response-5.MD)
 - YOUR-NAME-HERE: [Response](YOUR-LINK-HERE)
 - YOUR-NAME-HERE: [Response](YOUR-LINK-HERE)
 
