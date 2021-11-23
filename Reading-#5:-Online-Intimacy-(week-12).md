@@ -7,7 +7,7 @@
 - Cindy: [Response](https://github.com/clcl915/abc-student-repo/blob/master/readings/reading_5.md)
 - Clover: [Response](https://github.com/clover0208/abc-student-repo/blob/master/Reading/reading05.md)
 - Nawaf: [Response](https://github.com/nko2005/abc-student-repo/blob/master/Reading-Responses/Reading-Response-5.MD)
-- YOUR-NAME-HERE: [Response](YOUR-LINK-HERE)
+- Shirley: [Response](https://github.com/shirley-liu32/abc-student-repo/blob/master/readings/online_intimacy.md)
 - YOUR-NAME-HERE: [Response](YOUR-LINK-HERE)
 
 
