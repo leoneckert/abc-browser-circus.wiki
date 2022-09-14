@@ -1,7 +1,7 @@
 [how to add your work](#how-to-add-your-work)
 
 - Fay: [Code](https://github.com/Fayyyyli/abc-student/tree/master/mini-projects/coding-foundation) and [Webpage](https://fayyyyli.github.io/abc-student/mini-projects/coding-foundation/)
-- YOUR-NAME-HERE: [Code](YOUR-CODE-LINK-HERE) and [Webpage](YOUR-PAGES-LINK-HERE)
+- Jean: [Code](https://github.com/billiejean-regius/abc-student/tree/master/mini-projects/coding-foundation) and [Webpage](https://billiejean-regius.github.io/abc-student/mini-projects/coding-foundation/)
 - YOUR-NAME-HERE: [Code](YOUR-CODE-LINK-HERE) and [Webpage](YOUR-PAGES-LINK-HERE)
 - YOUR-NAME-HERE: [Code](YOUR-CODE-LINK-HERE) and [Webpage](YOUR-PAGES-LINK-HERE)
 - YOUR-NAME-HERE: [Code](YOUR-CODE-LINK-HERE) and [Webpage](YOUR-PAGES-LINK-HERE)
