@@ -1,7 +1,7 @@
 [how to add your work](#how-to-add-your-work)
 
 - Fay: [Code](https://github.com/Fayyyyli/abc-student/tree/master/mini-projects/coding-foundation) and [Webpage](https://fayyyyli.github.io/abc-student/mini-projects/coding-foundation/)
-- Jean: [Code](https://github.com/billiejean-regius/abc-student/tree/master/mini-projects/coding-foundation) and [Webpage](https://billiejean-regius.github.io/abc-student/mini-projects/coding-foundation/)
+- Jean: [Code](https://github.com/billiejean-regius/abc-student/tree/master/coding-exercises/coding-foundation) and [Webpage](https://billiejean-regius.github.io/abc-student/coding-exercises/coding-foundation/)
 - Linda: [Code](https://github.com/lindashao1220/abc-browser-class/tree/master/coding%20excercise1%20---%20boxes) and [Webpage](https://lindashao1220.github.io/abc-browser-class/coding%20excercise1%20---%20boxes)
 - YOUR-NAME-HERE: [Code](YOUR-CODE-LINK-HERE) and [Webpage](YOUR-PAGES-LINK-HERE)
 - YOUR-NAME-HERE: [Code](YOUR-CODE-LINK-HERE) and [Webpage](YOUR-PAGES-LINK-HERE)
