@@ -1,7 +1,7 @@
 [how to add your work](#how-to-add-your-work)
 
 - Linda: [Response](https://github.com/lindashao1220/abc-browser-class/blob/master/RR1.md)
-- YOUR-NAME-HERE: [Response](https://github.com/billiejean-regius/abc-student/blob/master/readings/RR1.md)
+- Jean: [Response](https://github.com/billiejean-regius/abc-student/blob/master/readings/RR1.md)
 - YOUR-NAME-HERE: [Response](YOUR-LINK-HERE)
 - YOUR-NAME-HERE: [Response](YOUR-LINK-HERE)
 - YOUR-NAME-HERE: [Response](YOUR-LINK-HERE)
