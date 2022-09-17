@@ -1,6 +1,6 @@
 [how to add your work](#how-to-add-your-work)
 
-- Linda: [Response](https://lindashao1220.github.io/abc-browser-class/README copy.md)
+- Linda: [Response](https://github.com/lindashao1220/abc-browser-class/blob/master/README%20copy.md)
 - YOUR-NAME-HERE: [Response](YOUR-LINK-HERE)
 - YOUR-NAME-HERE: [Response](YOUR-LINK-HERE)
 - YOUR-NAME-HERE: [Response](YOUR-LINK-HERE)
