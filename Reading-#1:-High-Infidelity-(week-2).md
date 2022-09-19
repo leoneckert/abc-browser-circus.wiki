@@ -2,7 +2,7 @@
 
 - Linda: [Response](https://github.com/lindashao1220/abc-browser-class/blob/master/RR1.md)
 - Jean: [Response](https://github.com/billiejean-regius/abc-student/blob/master/readings/RR1.md)
-- YOUR-NAME-HERE: [Response](YOUR-LINK-HERE)
+- Fay: [Response](https://github.com/Fayyyyli/abc-student/blob/master/reading-1.md)
 - YOUR-NAME-HERE: [Response](YOUR-LINK-HERE)
 - YOUR-NAME-HERE: [Response](YOUR-LINK-HERE)
 
