@@ -1,14 +1,6 @@
 [how to add your work](#how-to-add-your-work)
 
-- Oona: [Response](https://github.com/piinkoon/abc-student-repo/blob/master/readings/reading2.md)
-- Thomas: [Response](https://github.com/twaugh99/abc-student-repo/blob/master/blog/vernacularWeb.md)
-- Sophie: [Response](https://github.com/Xiao-Peng-Sophie/abc-student-repo/blob/master/projects/week2reading/reflection.md)
-- Cindy: [Response](https://github.com/clcl915/abc-student-repo/blob/master/readings/reading_2.md)
-- Clover: [Response](https://github.com/clover0208/abc-student-repo/blob/master/Reading/week02.md)
-- Shirley: [Response](https://github.com/shirley-liu32/abc-student-repo/blob/master/readings/vernacular_web.md)
-- Sonny: [Response](https://github.com/Sonnyyy77/abc-student-repo/blob/master/projects/Reading/reading-response-0913.md)
-- Nawaf: [Response](https://github.com/nko2005/abc-student-repo/blob/master/Reading-Responses/High-Infidelity-RR.md)
-
+- YOUR-NAME-HERE: [Response](YOUR-LINK-HERE)
 
 
 #### how to add your work
