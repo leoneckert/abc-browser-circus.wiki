@@ -1,6 +1,6 @@
 [how to add your work](#how-to-add-your-work)
 
-- Linda: [Response](https://github.com/lindashao1220/abc-browser-class/blob/master/RR1.md)
+- Linda: [Response](https://github.com/lindashao1220/abc2022/blob/master/RR1.md)
 - Jean: [Response](https://github.com/billiejean-regius/abc-student/blob/master/readings/RR1.md)
 - Fay: [Response](https://github.com/Fayyyyli/abc-student/blob/master/reading-1.md)
 - Vivian: [Response](https://github.com/vivian-xie/abc-student/blob/master/reading/reading1.md)
