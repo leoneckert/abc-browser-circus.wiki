@@ -1,13 +1,9 @@
 [how to add your work](#how-to-add-your-work)
 
-- Thomas: [Prototype](https://github.com/twaugh99/abc-student-repo/tree/master/projects/project-A/paperPrototypes)
-- Oona: [Prototype](https://github.com/piinkoon/abc-student-repo/blob/master/paper-prototypes/projectA.md)
-- Cindy: [Prototype](https://github.com/clcl915/abc-student-repo/blob/master/projects/project-A/paper-prototype/projectA_pp.md)
-- Clover: [Prototype](https://github.com/clover0208/abc-student-repo/blob/master/prototype.png)
-- Nawaf: [Prototype](https://nko2005.github.io/abc-student-repo/projects/Project-A/Paper-Proto.pdf)
-- Sonny: [Prototype](https://github.com/Sonnyyy77/abc-student-repo/blob/master/projects/project-A/IMG_3266.JPG)
-- Sophie: [Prototype](https://github.com/Xiao-Peng-Sophie/abc-student-repo/blob/master/projects/projectA_ideas/projectA.png)
-- Shirley: [Prototype](https://github.com/shirley-liu32/abc-student-repo/blob/master/projects/projectA/prototype.pdf)
+- YOUR-NAME-HERE: [Prototype](YOUR-LINK-HERE)
+- YOUR-NAME-HERE: [Prototype](YOUR-LINK-HERE)
+- YOUR-NAME-HERE: [Prototype](YOUR-LINK-HERE)
+- YOUR-NAME-HERE: [Prototype](YOUR-LINK-HERE)
 
 
 #### how to add your work
