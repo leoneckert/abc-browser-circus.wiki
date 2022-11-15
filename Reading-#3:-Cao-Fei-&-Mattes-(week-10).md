@@ -2,7 +2,7 @@
 
 - Linda: [Response](https://github.com/lindashao1220/abc2022/blob/master/RR3.md)
 - Fay: [Response](https://github.com/Fayyyyli/abc-student/blob/master/readings/Reading-CaoFei%26Mattes.md)
-- Vivian: [Response](https://github.com/Vivian-Xie/abc-student/blob/master/reading/reading3)
+- Vivian: [Response](https://vivian-xie.github.io/abc-student/reading/reading3)
 - YOUR-NAME-HERE: [Response](YOUR-LINK-HERE)
 
 
