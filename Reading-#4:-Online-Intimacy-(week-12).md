@@ -3,7 +3,7 @@
 
 - YOUR-NAME-HERE: [Response](YOUR-LINK-HERE)
 - YOUR-NAME-HERE: [Response](YOUR-LINK-HERE)
-- YOUR-NAME-HERE: [Response](YOUR-LINK-HERE)
+- Fay: [Response](https://github.com/Fayyyyli/abc-student/blob/master/readings/reading-OnlineIntimacy.md)
 - Jean: [Response](https://github.com/phiddiRegius/abc-student/blob/master/circus/readings/RR4.md)
 
 
